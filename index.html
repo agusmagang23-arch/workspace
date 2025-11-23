@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="StreamFlix – Nonton film dan serial terbaru dengan kualitas tinggi.">
+  <meta name="keywords" content="streaming film, nonton, serial, movie">
+  <title>StreamFlix – Streaming Film</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+      <div class="container header-inner">
+      <div class="logo">Stream<span>Flix</span></div>
+      <nav class="nav">
+        <a href="#">Beranda</a>
+        <a href="#">Serial</a>
+        <a href="#">Film</a>
+        <a href="#">Baru</a>
+      </nav>
+      <div class="actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode">☾</button>
+        <input id="searchInput" class="search" placeholder="Cari film, serial..." aria-label="Search">
+        <div class="profile">
+          <button id="loginBtn" class="btn light" style="padding:6px 10px">Login</button>
+          <div id="profileMenu" class="profile-menu" hidden>
+            <div class="pm-user"><strong id="pmName"></strong><div class="pm-email muted" id="pmEmail"></div></div>
+            <hr>
+            <button id="openWishlist" class="btn light" style="width:100%;text-align:left">Wishlist</button>
+            <a href="#" id="profilePage" class="btn light" style="width:100%;text-align:left;display:block;text-decoration:none;color:inherit">Profil</a>
+            <button id="logoutBtn" class="btn" style="width:100%;background:transparent;color:var(--muted);text-align:left">Logout</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1502136969935-8cfa4d2a7b21?q=80&w=1600&auto=format&fit=crop&ixlib=rb-4.0.3&s=1f06a393a0f7f2a5f6ad8d8fa3b8c2b3');"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1 class="title">Film Unggulan: The Midnight Chase</h1>
+        <p class="tagline">Aksi. Ketegangan. Kejar-kejaran malam hari yang tak terlupakan.</p>
+        <div class="hero-cta">
+          <button id="playHero" class="btn primary" data-trailer="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" data-title="The Midnight Chase">▶ Play</button>
+          <button class="btn light">Add to List</button>
+        </div>
+        </div>
+    </section>
+
+    <div id="wishlistModal" class="modal" aria-hidden="true">
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="wishlistTitle">
+        <button class="modal-close" aria-label="Close">✕</button>
+        <div class="modal-body">
+          <div style="flex:1">
+            <h3 id="wishlistTitle">Wishlist Saya</h3>
+            <div id="wishlistList" style="margin-top:12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="gridSentinel" style="height:2px"></div>
+
+    <section class="movies-section">
+      <div class="container">
+        <h2 class="section-title">Trending Now</h2>
+        <div class="carousel-wrap">
+          <button class="carousel-btn prev" aria-label="Previous">‹</button>
+          <div class="carousel" id="trendingCarousel">
+              <!-- repeatable cards -->
+              <div class="card" role="button" tabindex="0" data-id="p1" data-title="Poster 1" data-desc="Deskripsi singkat Poster 1" data-trailer="https://www.youtube.com/embed/dQw4w9WgXcQ">
+                <button class="wish-btn" aria-label="Add to wishlist">♡</button>
+                <img src="https://picsum.photos/300/450?random=1" alt="Poster 1">
+                <div class="card-meta">Poster 1</div>
+              </div>
+              <div class="card" role="button" tabindex="0" data-id="p2" data-title="Poster 2" data-desc="Deskripsi singkat Poster 2" data-trailer="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4">
+                <button class="wish-btn" aria-label="Add to wishlist">♡</button>
+                <img src="https://picsum.photos/300/450?random=2" alt="Poster 2">
+                <div class="card-meta">Poster 2</div>
+              </div>
+              <div class="card" role="button" tabindex="0" data-id="p3" data-title="Poster 3" data-desc="Deskripsi singkat Poster 3" data-trailer="https://www.youtube.com/embed/3fumBcKC6RE">
+                <button class="wish-btn" aria-label="Add to wishlist">♡</button>
+                <img src="https://picsum.photos/300/450?random=3" alt="Poster 3">
+                <div class="card-meta">Poster 3</div>
+              </div>
+              <div class="card" role="button" tabindex="0" data-id="p4" data-title="Poster 4" data-desc="Deskripsi singkat Poster 4" data-trailer="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4">
+                <button class="wish-btn" aria-label="Add to wishlist">♡</button>
+                <img src="https://picsum.photos/300/450?random=4" alt="Poster 4">
+                <div class="card-meta">Poster 4</div>
+              </div>
+              <div class="card" role="button" tabindex="0" data-id="p5" data-title="Poster 5" data-desc="Deskripsi singkat Poster 5" data-trailer="https://www.youtube.com/embed/tVj0ZTS4WF4">
+                <button class="wish-btn" aria-label="Add to wishlist">♡</button>
+                <img src="https://picsum.photos/300/450?random=5" alt="Poster 5">
+                <div class="card-meta">Poster 5</div>
+              </div>
+              <div class="card" role="button" tabindex="0" data-id="p6" data-title="Poster 6" data-desc="Deskripsi singkat Poster 6" data-trailer="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4">
+                <button class="wish-btn" aria-label="Add to wishlist">♡</button>
+                <img src="https://picsum.photos/300/450?random=6" alt="Poster 6">
+                <div class="card-meta">Poster 6</div>
+              </div>
+            </div>
+          <button class="carousel-btn next" aria-label="Next">›</button>
+        </div>
+
+          <div id="noResults" class="no-results" aria-live="polite" hidden>Film tidak ditemukan</div>
+
+        <h2 class="section-title">Semua Film</h2>
+        <div class="grid" id="movieGrid">
+          <!-- grid of films -->
+          <div class="card" role="button" tabindex="0" data-id="m11" data-title="Movie 11" data-desc="Deskripsi Movie 11" data-trailer="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4">
+            <button class="wish-btn" aria-label="Add to wishlist">♡</button>
+            <img src="https://picsum.photos/300/450?random=11" alt="Movie 11">
+            <div class="card-meta">Movie 11</div>
+          </div>
+          <div class="card" role="button" tabindex="0" data-id="m12" data-title="Movie 12" data-desc="Deskripsi Movie 12" data-trailer="https://www.youtube.com/embed/dQw4w9WgXcQ">
+            <button class="wish-btn" aria-label="Add to wishlist">♡</button>
+            <img src="https://picsum.photos/300/450?random=12" alt="Movie 12">
+            <div class="card-meta">Movie 12</div>
+          </div>
+          <div class="card" role="button" tabindex="0" data-id="m13" data-title="Movie 13" data-desc="Deskripsi Movie 13" data-trailer="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4">
+            <button class="wish-btn" aria-label="Add to wishlist">♡</button>
+            <img src="https://picsum.photos/300/450?random=13" alt="Movie 13">
+            <div class="card-meta">Movie 13</div>
+          </div>
+          <div class="card" role="button" tabindex="0" data-id="m14" data-title="Movie 14" data-desc="Deskripsi Movie 14" data-trailer="https://www.youtube.com/embed/3fumBcKC6RE">
+            <button class="wish-btn" aria-label="Add to wishlist">♡</button>
+            <img src="https://picsum.photos/300/450?random=14" alt="Movie 14">
+            <div class="card-meta">Movie 14</div>
+          </div>
+          <div class="card" role="button" tabindex="0" data-id="m15" data-title="Movie 15" data-desc="Deskripsi Movie 15" data-trailer="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4">
+            <button class="wish-btn" aria-label="Add to wishlist">♡</button>
+            <img src="https://picsum.photos/300/450?random=15" alt="Movie 15">
+            <div class="card-meta">Movie 15</div>
+          </div>
+          <div class="card" role="button" tabindex="0" data-id="m16" data-title="Movie 16" data-desc="Deskripsi Movie 16" data-trailer="https://www.youtube.com/embed/tVj0ZTS4WF4">
+            <button class="wish-btn" aria-label="Add to wishlist">♡</button>
+            <img src="https://picsum.photos/300/450?random=16" alt="Movie 16">
+            <div class="card-meta">Movie 16</div>
+          </div>
+          <div class="card" role="button" tabindex="0" data-id="m17" data-title="Movie 17" data-desc="Deskripsi Movie 17" data-trailer="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4">
+            <button class="wish-btn" aria-label="Add to wishlist">♡</button>
+            <img src="https://picsum.photos/300/450?random=17" alt="Movie 17">
+            <div class="card-meta">Movie 17</div>
+          </div>
+          <div class="card" role="button" tabindex="0" data-id="m18" data-title="Movie 18" data-desc="Deskripsi Movie 18" data-trailer="https://www.youtube.com/embed/dQw4w9WgXcQ">
+            <button class="wish-btn" aria-label="Add to wishlist">♡</button>
+            <img src="https://picsum.photos/300/450?random=18" alt="Movie 18">
+            <div class="card-meta">Movie 18</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modal detail film -->
+    <div id="modal" class="modal" aria-hidden="true">
+      <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" aria-label="Close">✕</button>
+        <div class="modal-body">
+          <div class="modal-poster"><img id="modalPoster" src="" alt="Poster"></div>
+          <div class="modal-info">
+            <h3 id="modalTitle"></h3>
+            <p id="modalDesc" class="muted"></p>
+            <div id="modalTrailer" class="trailer"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2025 StreamFlix — Demo UI. All rights reserved.</div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Movie — StreamFlix</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo"><a href="../index.html" style="color:inherit;text-decoration:none">Stream<span>Flix</span></a></div>
+      <nav class="nav">
+        <a href="../index.html">Beranda</a>
+        <a href="#">Film</a>
+      </nav>
+      <div class="actions">
+        <a href="../index.html" class="btn light">Kembali</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="padding:28px 18px">
+    <div id="notFound" style="display:none;text-align:center;padding:60px 0">
+      <h2>Film tidak ditemukan</h2>
+      <p><a href="../index.html">Kembali ke beranda</a></p>
+    </div>
+
+    <article id="movieDetail" style="display:none;">
+      <div style="display:flex;gap:20px;align-items:flex-start;flex-wrap:wrap">
+        <div style="flex:0 0 280px">
+          <img id="mdPoster" src="" alt="Poster" style="width:100%;border-radius:8px;display:block">
+        </div>
+        <div style="flex:1;min-width:260px">
+          <h1 id="mdTitle"></h1>
+          <p id="mdDesc" class="muted"></p>
+          <div style="margin-top:12px;display:flex;gap:10px;align-items:center">
+            <button id="mdPlay" class="btn primary">▶ Play Trailer</button>
+            <button id="mdWishlist" class="btn light">♡ Add to Wishlist</button>
+          </div>
+          <div id="mdPlayer" style="margin-top:18px"></div>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <script src="../js/movie.js"></script>
+</body>
+</html>

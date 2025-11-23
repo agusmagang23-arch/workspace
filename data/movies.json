@@ -1,0 +1,14 @@
+{
+  "movies": [
+    {"id":"m1","title":"The Midnight Chase","desc":"Aksi malam hari yang intens.","poster":"https://picsum.photos/seed/m1/400/600","trailer":"https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"},
+    {"id":"m2","title":"Lost in Neon","desc":"Drama kota yang penuh warna.","poster":"https://picsum.photos/seed/m2/400/600","trailer":"https://www.youtube.com/embed/dQw4w9WgXcQ"},
+    {"id":"m3","title":"Ocean Whisper","desc":"Petualangan yang menenangkan di lautan.","poster":"https://picsum.photos/seed/m3/400/600","trailer":"https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"},
+    {"id":"m4","title":"Crimson Sky","desc":"Sci-fi thriller dengan visual menawan.","poster":"https://picsum.photos/seed/m4/400/600","trailer":"https://www.youtube.com/embed/3fumBcKC6RE"},
+    {"id":"m5","title":"City of Echoes","desc":"Misteri kota yang tak terpecahkan.","poster":"https://picsum.photos/seed/m5/400/600","trailer":"https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"},
+    {"id":"m6","title":"Sunset Protocol","desc":"Kisah intervensi rahasia.","poster":"https://picsum.photos/seed/m6/400/600","trailer":"https://www.youtube.com/embed/tVj0ZTS4WF4"},
+    {"id":"m7","title":"Paper Boats","desc":"Drama keluarga hangat.","poster":"https://picsum.photos/seed/m7/400/600","trailer":"https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"},
+    {"id":"m8","title":"Neon Run","desc":"Kejar-kejaran futuristik.","poster":"https://picsum.photos/seed/m8/400/600","trailer":"https://www.youtube.com/embed/dQw4w9WgXcQ"},
+    {"id":"m9","title":"Hidden Letters","desc":"Romansa dengan twist.","poster":"https://picsum.photos/seed/m9/400/600","trailer":"https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"},
+    {"id":"m10","title":"Glass Harbor","desc":"Noir modern di pelabuhan.","poster":"https://picsum.photos/seed/m10/400/600","trailer":"https://www.youtube.com/embed/3fumBcKC6RE"}
+  ]
+}

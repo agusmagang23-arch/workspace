@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Login — StreamFlix</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="light">
+  <main style="display:flex;align-items:center;justify-content:center;height:100vh;">
+    <form id="loginForm" style="width:360px;padding:28px;border-radius:12px;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,0.08);">
+      <h2 style="margin:0 0 8px;color:#111">Masuk ke StreamFlix</h2>
+      <p style="margin:0 0 18px;color:#555">Masukkan nama dan email untuk demo.</p>
+      <label style="display:block;margin-bottom:8px;font-size:13px;color:#333">Nama</label>
+      <input id="name" required style="width:100%;padding:10px;border:1px solid #e6e6e9;border-radius:8px;margin-bottom:12px">
+      <label style="display:block;margin-bottom:8px;font-size:13px;color:#333">Email</label>
+      <input id="email" type="email" required style="width:100%;padding:10px;border:1px solid #e6e6e9;border-radius:8px;margin-bottom:18px">
+      <div style="display:flex;gap:8px;justify-content:flex-end">
+        <a href="index.html" style="align-self:center;color:#666;text-decoration:none">Batal</a>
+        <button type="submit" style="background:#e50914;color:#fff;border:0;padding:10px 14px;border-radius:8px;">Masuk</button>
+      </div>
+    </form>
+  </main>
+
+  <script>
+    const form = document.getElementById('loginForm');
+    form.addEventListener('submit', (e)=>{
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      if(!name || !email) return alert('Isi semua field');
+      localStorage.setItem('streamflix_user', JSON.stringify({name,email}));
+      window.location.href = 'index.html';
+    });
+  </script>
+</body>
+</html>

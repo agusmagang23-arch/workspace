@@ -1,0 +1,20 @@
+{
+  "name": "streamflix",
+  "version": "1.0.0",
+  "description": "Static demo streaming UI with simple Node API and build script",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "build": "esbuild js/script.js js/movie.js js/admin.js --bundle --minify --sourcemap --outdir=dist/js && mkdir -p dist/css && cp -r css dist/",
+    "dev": "node server/server.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "esbuild": "^0.18.0"
+  }
+}
